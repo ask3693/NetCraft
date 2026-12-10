@@ -1,0 +1,6 @@
+{
+  "name": "PageCraft",
+  "description": "Interactive remote-browser Page Object Model (POM) and semantic locator generator for Playwright and Selenium E2E testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
